@@ -256,3 +256,14 @@ el("downloadBtn").addEventListener("click", () => {
 // initial draw
 resizeCanvas();
 drawFrame(0);
+
+// Reverse count
+;(() => {
+  const field = id => document.getElementById(id);
+  const control = field('toolExtra');
+  control.addEventListener('click', () => {
+    const first = field('startValue'), last = field('endValue');
+    [first.value, last.value] = [last.value, first.value];
+    first.dispatchEvent(new Event('input', {bubbles: true}));
+  });
+})();

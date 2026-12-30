@@ -15,3 +15,7 @@ A single page tool that animates a numeric counter from any start value to any e
 
 ## Quick start
 Open index.html in a modern Chromium browser. Set your values. Click Preview then Record video then Download last video.
+
+## Tool update
+
+Reverse the start and end values to switch between counting up and down.
